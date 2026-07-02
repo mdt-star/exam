@@ -1,0 +1,32 @@
+# ========== 依赖 ==========
+node_modules/
+
+# ========== 数据库 ==========
+exam.db
+exam.db-shm
+exam.db-wal
+
+# ========== 系统隐藏文件 ==========
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+.directory
+~$*
+
+# ========== 开发文件 ==========
+package-lock.json
+*.log
+test.md
