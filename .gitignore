@@ -29,4 +29,5 @@ $RECYCLE.BIN/
 # ========== 开发文件 ==========
 package-lock.json
 *.log
+*.diff
 test.md
